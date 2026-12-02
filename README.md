@@ -12,8 +12,7 @@
 
 - 📫 How to reach me **vedikasawant1711@gmail.com**
 
-- 📄 Know about my experiences [https://docs.google.com/document/d/1N0fvamS64Qgi7ROiuduoegW-00KTddbVCRTeRwOqd6Q/edit?usp=sharing](https://docs.google.com/document/d/1N0fvamS64Qgi7ROiuduoegW-00KTddbVCRTeRwOqd6Q/edit?usp=sharing)
-- ⚡ I have a keen interest in problem-solving, So I'm learning DSA
+- ⚡ I have a keen interest in problem-solving.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
