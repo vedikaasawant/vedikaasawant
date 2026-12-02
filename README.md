@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Vedika Sawant</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate learner and enthusiast from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vedikaasawant&label=Profile%20views&color=0e75b6&style=flat" alt="vedikaasawant" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vedikaasawant" alt="vedikaasawant" /></a> </p>
 
-- 👀 I’m interested in Web Development and Designing
+- 👀 I’m interested in Cybersecurity and Designing
 - 🌱 I’m currently pursuing BTech in Computer Science and Engineering (IoT and Cybersecurity with Blockchain Technology at SVKM's Dwarkadas J. Sanghvi College of Engineering
 - 🎓 I have completed Diploma in Computer Science Engineering at SVKM's Shri Bhagubhai Mafatlal Polytechnic 
 - 💬 Ask me about **Figma, Canva, CSS**
